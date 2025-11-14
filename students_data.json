@@ -1,0 +1,67 @@
+[
+  {
+    "id": "S001",
+    "name": "Alice Johnson",
+    "age": 18,
+    "grade": "12th",
+    "marks": [
+      95,
+      92,
+      88,
+      90,
+      94
+    ]
+  },
+  {
+    "id": "S002",
+    "name": "Robert Smith",
+    "age": 17,
+    "grade": "11th",
+    "marks": [
+      88,
+      92,
+      90,
+      85,
+      89
+    ]
+  },
+  {
+    "id": "S003",
+    "name": "Carol Williams",
+    "age": 18,
+    "grade": "12th",
+    "marks": [
+      88,
+      90,
+      92,
+      87,
+      91
+    ]
+  },
+  {
+    "id": "S004",
+    "name": "David Brown",
+    "age": 16,
+    "grade": "10th",
+    "marks": [
+      92,
+      95,
+      89,
+      93,
+      90
+    ]
+  },
+  {
+    "id": "S005",
+    "name": "Emma Davis",
+    "age": 17,
+    "grade": "11th",
+    "marks": [
+      85,
+      88,
+      86,
+      84,
+      87
+    ]
+  }
+]
