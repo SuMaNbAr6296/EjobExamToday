@@ -1,0 +1,163 @@
+.track-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+}
+
+.track-title {
+  color: #333;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.track-subtitle {
+  color: #666;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.search-form {
+  display: flex;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+.search-input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.search-button {
+  padding: 0.75rem 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.search-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.search-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.complaints-list {
+  margin-top: 2rem;
+}
+
+.complaints-list h3 {
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.complaint-card {
+  background: white;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.complaint-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.complaint-type {
+  font-weight: 600;
+  color: #667eea;
+  font-size: 1.1rem;
+}
+
+.complaint-status {
+  padding: 0.35rem 1rem;
+  border-radius: 20px;
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.complaint-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.complaint-footer {
+  display: flex;
+  justify-content: space-between;
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.complaint-remarks {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #f5f5f5;
+  border-left: 4px solid #667eea;
+  border-radius: 5px;
+}
+
+.complaint-photo {
+  margin-top: 1rem;
+}
+
+.complaint-photo img {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.message {
+  padding: 1rem;
+  border-radius: 5px;
+  margin: 1rem auto;
+  text-align: center;
+  max-width: 600px;
+}
+
+.message.info {
+  background: #e3f2fd;
+  color: #1976d2;
+  border: 1px solid #bbdefb;
+}
+
+.message.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+@media (max-width: 768px) {
+  .track-container {
+    padding: 1rem;
+  }
+
+  .search-form {
+    flex-direction: column;
+  }
+
+  .complaint-footer {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
